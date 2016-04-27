@@ -15,6 +15,7 @@ convoltutional_NN.py -- load image data and output image dimensions, train convo
 
 ### DESCRIPTION
 The Flagstaff Campus of USGS serves the nation, general public, and science community by providing new knowledge about our solar system. Dr. Ryan Anderson at USGS conducts research aimed at allowing us to better understand the origins, evolutions, and history of Mars through geological processes. The aim of the Automated Terrain Mapping of Mars project is to provide USGS with a more efficient approach to map terrains such as valleys, canyons, sinuous ridges, and sand dunes on Mars’ surface. 
+
 We developed a customized software solution that automates the annotation process by taking in an orbital data set (TIFF Image) with a terrain type of interest (e.g., canyons) and apply a neural network that will detect similar terrain in an efficient amount of time. More specifically, the designed computer program will allow human users to automate the task of identifying characteristic terrain types on Mars’ surface by loading HiRISE (i.e. high resolution) images into the system for processing, have the neural network learn to recognize certain terrain types, then produce the results as an image. The key pieces of functionality for the planned system involve pre and post processing of a data set and
 using a Machine Learning algorithm to recognize patterns in the input orbital data.	
 	
