@@ -1,17 +1,17 @@
 ### USER COMMANDS
 
 ### NAME
-convoltutional_NN.py -- load image data and output image dimensions, train convolutional neural network on image data, and make predictions by loading neural network data and writing image. 
+cnn.py -- load image data and output image dimensions, train convolutional neural network on image data, and make predictions by loading neural network data and writing image. 
 
 ### SYNOPSIS
 	Load image data:
-		python convolutional_NN.py load testFile.tif trainFile.tif   
+		python cnn.py load testFile.tif trainFile.tif   
 
 	Train convolutional neural network:
-		python convolutional_NN.py train testFile.tif trainFile.tif --epochs=25
+		python cnn.py train testFile.tif trainFile.tif --epochs=25
 
 	Make predictions on input image:
-		python convolutional_NN.py predict inputFile.tif
+		python cnn.py predict inputFile.tif
 
 ### DESCRIPTION
 The Flagstaff Campus of USGS serves the nation, general public, and science community by providing new knowledge about our solar system. Dr. Ryan Anderson at USGS conducts research aimed at allowing us to better understand the origins, evolutions, and history of Mars through geological processes. The aim of the Automated Terrain Mapping of Mars project is to provide USGS with a more efficient approach to map terrains such as valleys, canyons, sinuous ridges, and sand dunes on Mars’ surface. 
@@ -39,7 +39,7 @@ Implementation by Tsosie Schneider, Jorge Felix-Caudillo, Sean Baquiro, Matthew 
 ### AVAILABILITY
 Source code is available on github for download. Project title Automated Terrain Mapping of Mars.
 ### COPYRIGHT
-The Automated Terrain Mapping of Mars includes code and technology from several other projects. We thank the owners for making their technologies available. 
+The Automated Terrain Mapping of Mars includes code and technology from several other projects. We thank the owners for making their technologies available. A list of the technologies is found below. 
 
 C++
 Python
