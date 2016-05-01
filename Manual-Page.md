@@ -42,9 +42,15 @@ Source code is available on github for download. Project title Automated Terrain
 The Automated Terrain Mapping of Mars includes code and technology from several other projects. We thank the owners for making their technologies available. A list of the technologies is found below. 
 
 C++
+
 Python
+
 OpenJpeg
+
 Theano
+
 Boost
+
 Hexagon Geospatial
+
 GDAL
